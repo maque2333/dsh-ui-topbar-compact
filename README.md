@@ -66,15 +66,6 @@ dsh plugin --profile web remove dsh-ui-topbar-compact
 
 兼容版本:**DSH 0.1.0-rc.6**(更高版本未验证)。
 
-## 发布清单
-
-首次发布前请检查:
-
-1. 创建 GitHub 仓库并推送:`https://github.com/maque2333/dsh-ui-topbar-compact`(创建时**不要**勾选初始化 README/LICENSE,本地仓库已包含);
-2. (可选)若想用 scope,把 `name` 改为 `@maque2333/dsh-ui-topbar-compact`,并在 `publishConfig` 保留 `access: public`;
-3. 本地验证:`node --check lib/client.js && node --check lib/index.js`;
-4. 推 tag 自动发版(GitHub Actions 已配置,需在仓库设置里配 `NPM_TOKEN` secret),或手动 `npm publish`。
-
 ## License
 
 [MIT](./LICENSE)
