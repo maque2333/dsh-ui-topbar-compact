@@ -15,8 +15,8 @@
 
 | | 原生 (Native) | 安装插件后 (With plugin) |
 | --- | --- | --- |
-| **亮色 Light** | ![原生顶栏 · 亮色](./showcase/native-Light.png) | ![紧凑顶栏 · 亮色](./showcase/plugin-Light.png) |
-| **暗色 Dark** | ![原生顶栏 · 暗色](./showcase/native-Dark.png) | ![紧凑顶栏 · 暗色](./showcase/plugin-Dark.png) |
+| **亮色 Light** | ![原生顶栏 · 亮色](./showcase/native-Light.jpg) | ![紧凑顶栏 · 亮色](./showcase/plugin-Light.jpg) |
+| **暗色 Dark** | ![原生顶栏 · 暗色](./showcase/native-Dark.jpg) | ![紧凑顶栏 · 暗色](./showcase/plugin-Dark.jpg) |
 
 单行布局示意:
 
