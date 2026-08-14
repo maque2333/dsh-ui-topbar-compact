@@ -1,7 +1,7 @@
-# dsh-ui-topbar
+# dsh-ui-topbar-compact
 
-> DSH web UI 顶栏插件:单行布局 + 药丸视图切换 + 淡分割线。
-> A DSH web UI client plugin: one-line top bar, pill-style view switcher, subtler divider.
+> DSH web UI 紧凑顶栏插件:顶栏变窄、单行布局 + 药丸视图切换 + 淡分割线。
+> A DSH web UI client plugin: a compact, one-line top bar with a pill-style view switcher and subtler divider.
 
 给 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) Web UI 的一个纯样式插件,重新设计会话顶栏(`conversation.session.header` 槽位):
 
@@ -26,7 +26,7 @@ DSH 通过 npm 包名 + profile 的 patch 层挂载插件,两步:
 **1. 把包装进你的 web profile**
 
 ```bash
-dsh plugin --profile web add dsh-ui-topbar
+dsh plugin --profile web add dsh-ui-topbar-compact
 ```
 
 **2. 在 profile 的 patch 层挂一行**
@@ -36,7 +36,7 @@ dsh plugin --profile web add dsh-ui-topbar
 ```yaml
 - insert:
     - id: ui-topbar
-      name: 'dsh-ui-topbar'
+      name: 'dsh-ui-topbar-compact'
 ```
 
 重启 `dsh web` 即可生效。
@@ -46,7 +46,7 @@ dsh plugin --profile web add dsh-ui-topbar
 ```bash
 # 1. 从 cordis.patch.yml 中删掉上面的 insert 行
 # 2. 移除包
-dsh plugin --profile web remove dsh-ui-topbar
+dsh plugin --profile web remove dsh-ui-topbar-compact
 ```
 
 ## 设计要点与兼容性
@@ -64,7 +64,7 @@ dsh plugin --profile web remove dsh-ui-topbar
 首次发布前请检查:
 
 1. 修改 `package.json` 的 `repository.url` 为你的 GitHub 仓库地址;
-2. (可选)若想用 scope,把 `name` 改为 `@<你的用户名>/dsh-ui-topbar`,并在 `publishConfig` 保留 `access: public`;
+2. (可选)若想用 scope,把 `name` 改为 `@<你的用户名>/dsh-ui-topbar-compact`,并在 `publishConfig` 保留 `access: public`;
 3. 本地验证:`node --check lib/client.js && node --check lib/index.js`;
 4. 推 tag 自动发版(GitHub Actions 已配置),或手动 `npm publish`。
 

@@ -1,5 +1,5 @@
 {
-  "name": "dsh-ui-topbar",
+  "name": "dsh-ui-topbar-compact",
   "version": "0.1.0",
   "description": "DSH web UI top bar: single-line header layout, pill-style view switcher, and a subtler divider.",
   "keywords": [
