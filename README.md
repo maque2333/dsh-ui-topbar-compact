@@ -11,7 +11,14 @@
 | 视图切换 | 下划线标签(Tab) | **药丸开关**(圆角胶囊,选中段实心高亮),位于 Session log 下载按钮左侧 |
 | 分割线 | 强色 `border-l2` 发丝线 | 极淡的 `border-l1` 混色,不再抢注意力 |
 
-## 效果一览
+## 效果展示 / Showcase
+
+| | 原生 (Native) | 安装插件后 (With plugin) |
+| --- | --- | --- |
+| **亮色 Light** | ![原生顶栏 · 亮色](./showcase/native-Light.png) | ![紧凑顶栏 · 亮色](./showcase/plugin-Light.png) |
+| **暗色 Dark** | ![原生顶栏 · 暗色](./showcase/native-Dark.png) | ![紧凑顶栏 · 暗色](./showcase/plugin-Dark.png) |
+
+单行布局示意:
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
